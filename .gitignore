@@ -1,0 +1,78 @@
+#  roomcounter – files Git should never track
+
+# ---------- Secrets (commit the *.example versions instead) ----------
+secrets.yaml
+.env
+.env.*
+!.env.example
+server/mosquitto/config/passwd
+*.pem
+*.key
+
+# ---------- KiCad ----------
+# per-user view settings, caches, locks, backups, autosaves
+*.kicad_prl
+fp-info-cache
+*.lck
+~*.lck
+*-backups/
+_autosave-*
+\#auto_saved_files\#
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bak
+*.bck
+*-cache.lib
+*-rescue.lib
+*-rescue.kicad_sym
+# generated manufacturing / documentation output
+hardware/pcb/gerbers/
+hardware/pcb/production/
+hardware/pcb/fab/
+hardware/pcb/outputs/
+*.gbr
+*.gbrjob
+*.drl
+*.pos
+*-drl_map.*
+*.zip
+
+# ---------- Enclosure ----------
+# STL / 3MF / G-code exported from the .scad source
+hardware/enclosure/*.stl
+hardware/enclosure/*.3mf
+*.gcode
+*.bgcode
+
+# ---------- ESPHome ----------
+.esphome/
+firmware/**/.esphome/
+*.bin
+*.elf
+*.map
+__pycache__/
+
+# ---------- Server ----------
+# runtime data if bind-mounted instead of Docker volumes, and local backups
+server/data/
+server/backup/
+backup/
+*.tar.gz
+
+# ---------- Tooling ----------
+.venv/
+venv/
+node_modules/
+.pio/
+*.log
+
+# ---------- OS / editors ----------
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*~
