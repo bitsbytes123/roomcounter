@@ -10,7 +10,7 @@ Item,Reference,Qty,Part,Value,Description,Footprint,Notes,Est. unit cost (USD),E
 9,J2,1,"Pin header 1x5, right angle",2.54 mm,Sensor connector,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Horizontal,Pin order VIN GND SCL SDA INT. XSHUT should not be connected,0.05,0.05
 10,SW1,1,Power switch,"SPST slide, SS12D00 or similar",Switch,Button_Switch_THT:SS12D00,Use a good-quality switch. Intermittent contact can cause random resets,0.07,0.07
 11,PCB,1,Printed circuit board,"2-layer, 1.6 mm, 80 x 27 mm",Carrier board,—,"Price per board from a 5-10 pc order, excl. shipping. Recommend JLCPCB or similar",1,1
-12,—,1,VL53L1X breakout,"ToF sensor, VIN 3.3 V",Time-of-flight distance sensor,—,—,5,5
+12,—,1,VL53L1X breakout,ToF sensor,Time-of-flight distance sensor,—,—,5,5
 13,—,1,18650 Li-ion cell,"≥3000 mAh, genuine brand",Battery,—,Avoid unbranded high capacity cells. Using reclaimed cells helps reduce the cost,2,2
 14,—,1,18650 holder with leads,"1-cell, spring contacts",Battery holder,—,—,0.5,0.5
 15,—,2,JST-XH 2-pin housing + crimps,XHP-2 + SXH-001T,Crimped connectors for battery,—,—,0.1,0.2
