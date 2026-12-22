@@ -38,9 +38,6 @@ hardware/pcb/outputs/
 *.zip
 
 # ---------- Enclosure ----------
-# STL / 3MF / G-code exported from the CAD source
-hardware/enclosure/*.stl
-hardware/enclosure/*.3mf
 *.gcode
 *.bgcode
 
