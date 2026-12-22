@@ -14,7 +14,7 @@ Item,Reference,Qty,Part,Value,Description,Footprint,Notes,Est. unit cost (USD),E
 13,—,1,18650 Li-ion cell,"≥3000 mAh, genuine brand",Battery,—,Avoid unbranded high capacity cells. Using reclaimed cells helps reduce the cost,2,2
 14,—,1,18650 holder with leads,"1-cell, spring contacts",Battery holder,—,—,0.5,0.5
 15,—,2,JST-XH 2-pin housing + crimps,XHP-2 + SXH-001T,Crimped connectors for battery,—,—,0.1,0.2
-16,—,4,Socket head cap screw,M3 x 6,PCB to case,—,—,0.05,0.2
-17,—,4,Brass heatset insert,M3 x 4 x 5,,—,—,0.03,0.12
+16,—,2,Socket head cap screw,M3 x 6,PCB to case,—,—,0.05,0.1
+17,—,2,Brass heatset insert,M3 x 4 x 5,,—,—,0.03,0.06
 18,—,1,3D-printed case,"PETG/ABS/ASA, ~60 g",Enclosure + lid,—,—,1.2,1.2
-,,,,,,,"Estimated total per unit (excl. shipping, tools, solder)",,14.2
+,,,,,,,"Estimated total per unit (excl. shipping, tools, solder)",,14.04
